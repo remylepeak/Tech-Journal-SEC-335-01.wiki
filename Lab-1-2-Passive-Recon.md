@@ -1,1 +1,2 @@
-For this lab, we decided to run scans and find out more abnout kali.org and the people who run it. 
+For this lab, we decided to run scans and find out more about chegg.com and the people who run it. I have used Chegg before in Champlain to help me out with statistics homework, so I was curious to learn more about this site. 
+From simple google searches we found that chegg has four different domains, all of which were hosted with QWS Cloudfront. We couldn't much info based off of the IP addresses, other than the locations of two different servers, one being around the Chicago timezone, and the other being more specific in Ashburn, VA. https://drive.google.com/file/d/1BvHlelq3-X4EwJukLWP_ygQlvT4hObZ8/view?usp=sharing was gathered from using theHarvester. 
