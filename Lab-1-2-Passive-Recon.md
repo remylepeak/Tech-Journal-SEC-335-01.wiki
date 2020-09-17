@@ -1,0 +1,1 @@
+For this lab, we decided to run scans and find out more abnout kali.org and the people who run it. 
