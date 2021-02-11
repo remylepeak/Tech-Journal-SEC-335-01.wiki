@@ -1,4 +1,4 @@
-nmap -sp command tells nmap to not scan the ports, and simply print out all the hosts that respond to the simple scan. It prints both live hosts and hosts that are down. You can scan one IP address, multiple ones, or all of possible Ip addresses on a network. 
+Nmap -sp command tells nmap to not scan the ports, and simply print out all the hosts that respond to the simple scan. It prints both live hosts and hosts that are down. You can scan one IP address, multiple ones, or all of possible Ip addresses on a network. 
 
 -p signifies nmap so scan all of the ports for the specific list of Ip addresses it is told to scan. An example of this is nmap -p (Ip address here). 
 
