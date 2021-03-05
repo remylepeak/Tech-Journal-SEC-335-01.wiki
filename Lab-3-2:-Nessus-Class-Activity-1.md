@@ -1,1 +1,1 @@
-c
+Follow the instructions in the lab, it is very straightforward to finish. Make sure nessus is running on kali, and you navigate to the GUI at 127.0.0.1:8834. For this make sure that the network is set to host-only,  or else you won't be able to connect. The scan that was submitted is an advanced scan of the network 192.168.124.129/24. Once you configure the scan you can run the scan, and can only filter certain priority levels depending on what you are looking for. 
