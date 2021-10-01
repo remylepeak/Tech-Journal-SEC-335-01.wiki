@@ -1,0 +1,1 @@
+sudo cewl -w passwords.txt -d 9 -m 4 http://10.0.5.21/bios/
