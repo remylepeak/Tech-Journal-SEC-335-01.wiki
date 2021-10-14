@@ -13,3 +13,6 @@ Sudo nmap 10.0.17.173 -p 3389, or -A, or -sV.
 For scanning only open ports using nmap, use this code:
 sudo nmap 10.0.17.173 -sV -p 1-6000
 
+You can also list individuals ports as long as there is a comma in between, like so:
+sudo nmap 10.0.17.173 -p 335,432,543543, etc..
+
