@@ -11,3 +11,5 @@ for host in $(cat $hostfile); do
   done
 done
 
+Without sudo command or -Pn flag nmap will not specify the specific port that is open.
+Pretty straightforward besides the file that was created, using basic wireshark tools and Kali/Nmap commands.
