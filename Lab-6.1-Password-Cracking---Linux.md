@@ -3,3 +3,5 @@ Using sudo cat /etc/shadow as a command, you can view the password hashes once y
 When using John the Ripper, make sure to unshadow, as this makes is much easier for the password cracking application to use... unshadow passwdcopy.txt shadowcopy.txt > unshadowed.txt.
 
 The specific code used when running hashcat is as follows: hashcat -m 1800 -a 0 -o cracked.txt 3usershadow.txt /usr/share/wordlists/rockyou.txt
+
+Link to hashcat extensive man page... https://hashcat.net/wiki/doku.php?id=hashcat
