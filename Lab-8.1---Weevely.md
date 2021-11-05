@@ -1,1 +1,5 @@
-fds
+This lab uses more stealthy components compared to other labs that we have done, by utilizing the fact that PHP web shells can be used as a backdoor because it isn't detected by IDS/IPS. Although we do turn off windows defender, this is for a slightly different purpose. We use weevely to create a backdoor session, using the following code... weevely generate password filename.php.
+
+Once you upload the weevely script to the target machine, you can execute the script. Use the following code... weevely http://10.0.10.12/upload/filename.php password.
+
+This assignment was new to me in the way of creating a backdoor that is so stealthy because of the fact that traffic is encrytped so it much harder to detect. These commands were also fairly easy to understand and use, which made the lab go fairly quickly and smoothly. Once I was in the correct directory, as I wasn't for a little bit and had issues, everything else ran accordingly. This helped refresh some of the commands used in the previous labs as well. 
