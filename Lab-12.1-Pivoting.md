@@ -1,1 +1,1 @@
-c
+This lab was mostly straight-forward for me, as the
